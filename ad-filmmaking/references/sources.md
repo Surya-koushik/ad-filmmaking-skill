@@ -78,6 +78,8 @@ Early visual notes showed different roles for the product. The Cadbury cricket f
 
 </details>
 
+Six shorter visual passes add examples of making relative force legible in one wide (Fevicol Elephant Haisha), turning a formal ritual on one spontaneous action (Cadbury Flag), keeping the product visible through room design (Asian Paints Kachua), building intimacy through familiar activity (SBI Life sewing machine), letting a two-person conversation carry a film (Titan Raga Airport), and expanding the consequences of a small intervention (M-Seal Will). Dialogue and individual credits remain open.
+
 ## Moonshot corpus
 
 All 65 film entries are indexed by the five original study batches. The graph synthesizes the per-film notes and batch comparisons. These are creative observations, with no performance data attached.
@@ -176,4 +178,3 @@ All 65 film entries are indexed by the five original study batches. The graph sy
 - [Moonshot | Subway - Vishwanathan Anand | Sweaty Vishy](https://www.youtube.com/watch?v=sI4Hx9-MXLk) (34 s)
 
 </details>
-
